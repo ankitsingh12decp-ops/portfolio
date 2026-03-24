@@ -13,63 +13,27 @@ import { useTheme } from "./ThemeContext";
 import ResumePage from "./components/Resume";
 
 const FEATURED_REPOS = [
-  "File-System-Recovery-and-Optimization-Tool",
-  "Feedback_servey",
-  "SupplySenseAI",
-  "Weather-Food-Movies_API",
-  "Full-Stack-E-Commerce",
+  "EV-Range-Prediction-System"   // 👈 ADD THIS
 ];
 
 const PROJECT_DETAILS = {
-  "File-System-Recovery-and-Optimization-Tool": {
-    title: "File System Recovery & Optimization Tool",
-    description:
-      "A system-level project that simulates file operations, supports deleted file recovery, tracks storage usage, logs activity, and improves file system performance through optimization features.",
-    tech: ["Java", "File Handling", "System Design", "Data Structures"],
-    demoLink: "",
-    image:
-      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500&h=300&fit=crop",
-  },
-
-  Feedback_servey: {
-    title: "Feedback Survey Platform",
-    description:
-      "A full-stack collaborative application for collecting, managing, and analyzing user feedback through surveys with an interactive and user-friendly interface.",
-    tech: ["React", "Node.js", "MongoDB", "JavaScript"],
-    demoLink: "",
-    image:
-      "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=500&h=300&fit=crop",
-  },
-
-  SupplySenseAI: {
-    title: "SupplySenseAI",
-    description:
-      "An AI-driven solution for forecasting material requirements and managing inventory efficiently to reduce shortages, lower costs, and streamline supply chain operations.",
-    tech: ["Python", "AI", "Machine Learning", "React", "Node.js", "MongoDB"],
-    demoLink: "",
-    image:
-      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=500&h=300&fit=crop",
-  },
-
-  "Weather-Food-Movies_API": {
-    title: "Weather Food Movies API Hub",
-    description:
-      "A multi-API integration project that combines weather, food, and movie data to deliver a dynamic, engaging, and interactive user experience using more than three APIs.",
-    tech: ["React", "API Integration", "JavaScript", "Web Development"],
-    demoLink: "https://weather-food-movies-api.vercel.app/",
-    image:
-      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&h=300&fit=crop",
-  },
-
-  "Full-Stack-E-Commerce": {
-    title: "Full Stack E-Commerce Platform",
-    description:
-      "A collaborative full-stack e-commerce application featuring product listings, cart management, user authentication, and order processing for a complete shopping experience.",
-    tech: ["React", "Node.js", "MongoDB", "JavaScript"],
-    demoLink: "https://payment-order-full-stack-ecommerce-q4nq.vercel.app/",
-    image:
-      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&h=300&fit=crop",
-  },
+"EV-Range-Prediction-System": {
+  title: "Electric Vehicle Range Prediction System",
+  description:
+    "A machine learning-based system designed to predict electric vehicle driving range using multiple regression models. It includes data preprocessing, feature engineering, and comparative model evaluation to improve prediction accuracy and reduce range anxiety.",
+  tech: [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "Seaborn",
+    "Scikit-Learn",
+    "Machine Learning"
+  ],
+  demoLink: "",
+  image:
+    "https://www.avl.com/sites/default/files/styles/social_media/public/2023-01/gl_iodp_image_avl_battery_lifecycle_management_visual.png.jpg?h=d1cb525d&itok=qDQhXjgM",
+},
 };
 
 export default function App() {
@@ -80,8 +44,8 @@ export default function App() {
     async function fetchProjects() {
       try {
         const response = await fetch(
-          "https://api.github.com/users/pandeysurajkumar/repos?per_page=50"
-        );
+  "https://api.github.com/users/ankitsingh12decp-ops/repos?per_page=50"
+);
 
         if (!response.ok) {
           throw new Error("Failed to fetch projects");
@@ -124,10 +88,10 @@ export default function App() {
             title: customData.title || repoName.replace(/-/g, " "),
             description: customData.description || "GitHub Project",
             tech: customData.tech || ["Project"],
-            githubLink: `https://github.com/pandeysurajkumar/${repoName}`,
+            githubLink: `https://github.com/ankitsingh12decp-ops/${repoName}`,
             demoLink:
               customData.demoLink ||
-              `https://github.com/pandeysurajkumar/${repoName}`,
+              `https://github.com/ankitsingh12ap/${repoName}`,
             image: customData.image || null,
           };
         });

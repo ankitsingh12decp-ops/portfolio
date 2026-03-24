@@ -53,7 +53,7 @@ export default function Projects({ projects = [] }) {
           </motion.div>
 
           <motion.a
-            href="mailto:pandeysurajkumar265@gmail.com"
+            href="mailto:ankitsingh12decp@gmail.com"
             whileHover={{ scale: 1.05, y: -2 }}
             className={`relative hidden rounded-full border px-4 py-2 text-xs font-semibold transition sm:inline-flex ${
               theme === "dark"

@@ -68,7 +68,7 @@ export default function Navbar() {
             theme === "dark" ? "text-white" : "text-slate-900"
           }`}
         >
-          Suraj
+          Ankit
           <span className={theme === "dark" ? "text-indigo-400" : "text-indigo-600"}>
             .
           </span>

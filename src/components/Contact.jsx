@@ -31,7 +31,7 @@ export default function Contact() {
   const [focusedField, setFocusedField] = useState(null);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText("pandeysurajkumar265@gmail.com");
+    navigator.clipboard.writeText("ankitsingh12decp@gmail.com");
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -92,7 +92,7 @@ export default function Contact() {
     {
       icon: Mail,
       title: "Email",
-      value: "pandeysurajkumar265@gmail.com",
+      value: "ankitsingh12decp@gmail.com",
       description: "Respond within 24 hours",
       color: "from-blue-500 to-cyan-500",
       bgColor:
@@ -105,7 +105,7 @@ export default function Contact() {
     {
       icon: Phone,
       title: "Phone",
-      value: "+91-9508470164",
+      value: "+91-9508611463",
       description: "Call or WhatsApp anytime",
       color: "from-green-500 to-emerald-500",
       bgColor:
@@ -143,37 +143,38 @@ export default function Contact() {
     },
   ];
 
-  const socialLinks = [
-    {
-      icon: Linkedin,
-      href: "https://www.linkedin.com/in/suraj-pandey265/",
-      label: "LinkedIn",
-      color: "from-blue-600 to-blue-400",
-    },
-    {
-      icon: Github,
-      href: "https://github.com/pandeysurajkumar",
-      label: "GitHub",
-      color: "from-slate-700 to-slate-500",
-    },
-    {
-      icon: Instagram,
-      href: "https://www.instagram.com/suraj_pandey_9973/",
-      label: "Instagram",
-      color: "from-pink-500 via-red-500 to-yellow-500",
-    },
-    {
-      icon: Facebook,
-      href: "https://www.facebook.com/profile.php?id=100010856507466",
-      label: "Facebook",
-      color: "from-blue-700 to-blue-500",
-    },
-    {
-      icon: Youtube,
-      href: "https://youtube.com/@pandeyvlogs9973?si=0FuTIPDwMtENmERn",
-      label: "YouTube",
-      color: "from-red-600 to-red-500",
-    },
+const socialLinks = [
+  {
+    icon: Linkedin,
+    href: "https://www.linkedin.com/in/ankitkumar11463/",
+    label: "LinkedIn",
+    color: "from-blue-600 to-blue-400",
+  },
+  {
+    icon: Github,
+    href: "https://github.com/ankitsingh12decp-ops",
+    label: "GitHub",
+    color: "from-slate-700 to-slate-500",
+  },
+
+    // {
+    //   icon: Instagram,
+    //   href: "https://www.instagram.com/suraj_pandey_9973/",
+    //   label: "Instagram",
+    //   color: "from-pink-500 via-red-500 to-yellow-500",
+    // },
+    // {
+    //   icon: Facebook,
+    //   href: "https://www.facebook.com/profile.php?id=100010856507466",
+    //   label: "Facebook",
+    //   color: "from-blue-700 to-blue-500",
+    // },
+    // {
+    //   icon: Youtube,
+    //   href: "https://youtube.com/@pandeyvlogs9973?si=0FuTIPDwMtENmERn",
+    //   label: "YouTube",
+    //   color: "from-red-600 to-red-500",
+    // },
   ];
 
   return (
@@ -275,7 +276,7 @@ export default function Contact() {
               theme === "dark" ? "text-slate-400" : "text-slate-500"
             }`}
           >
-            I'm currently open to full-time roles and internships in Software Development, Full Stack Development, and Backend Engineering.
+            I'm currently open to full-time roles and internships in Data Science, Machine Learning, and Data Analytics.
           </motion.p>
 
           <motion.p
@@ -287,7 +288,7 @@ export default function Contact() {
               theme === "dark" ? "text-slate-400" : "text-slate-500"
             }`}
           >
-            If you're looking for a developer who can turn ideas into responsive, scalable, and efficient web applications, let's connect. I'm excited to bring value to meaningful projects and teams.
+            If you're looking for a data-driven professional who can transform raw data into meaningful insights and intelligent solutions, let's connect. I'm excited to bring value to meaningful projects and teams.
           </motion.p>
         </motion.div>
 

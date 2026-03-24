@@ -59,29 +59,29 @@ function CounterCard({ value, label }) {
 
 export default function About() {
   const stats = [
-    { value: "10+", label: "Projects" },
+    { value: "5+", label: "Projects" },
     { value: "5+", label: "Certificates" },
     { value: "3★", label: "HackerRank" },
     { value: "2027", label: "Grad Year" },
   ];
 
-  const insightCards = [
-    {
-      icon: "💻",
-      title: "Full Stack Development",
-      desc: "Build responsive and user-focused web applications using React, Node.js, Express, and MongoDB with clean design, smooth functionality, and practical implementation.",
-    },
-    {
-      icon: "⚙️",
-      title: "Backend Engineering",
-      desc: "Develop scalable backend systems, secure authentication flows, REST APIs, and database-driven applications using Java, Spring Boot, MySQL, and MongoDB.",
-    },
-    {
-      icon: "🚀",
-      title: "Problem Solving Approach",
-      desc: "Focus on writing clean, maintainable, and efficient code to create reliable software solutions for real-world problems, including analytics-driven and real-time platforms.",
-    },
-  ];
+const insightCards = [
+  {
+    icon: "📊",
+    title: "Data Science & Analytics",
+    desc: "Analyze, clean, and interpret complex datasets using Python, Pandas, NumPy, and visualization tools like Matplotlib and Tableau to extract meaningful insights and support data-driven decisions.",
+  },
+  {
+    icon: "🤖",
+    title: "Machine Learning",
+    desc: "Build and deploy supervised and unsupervised machine learning models using scikit-learn to solve real-world problems such as prediction, classification, and clustering with optimized performance.",
+  },
+  {
+    icon: "☁️",
+    title: "Big Data & Technologies",
+    desc: "Work with large-scale data processing tools including Hadoop and Apache technologies, along with SQL and cloud-based systems, to manage, process, and analyze high-volume data efficiently.",
+  },
+];
 
   return (
     <section
@@ -94,30 +94,29 @@ export default function About() {
       </div>
 
       <p className="mt-6 leading-8 text-slate-300">
-        I&apos;m a Computer Science Engineering undergraduate at Lovely Professional University with a strong interest in{" "}
+        I am a Computer Science Engineering undergraduate at Lovely Professional University with a strong interest in{" "}
         <span className="font-semibold text-indigo-400">
-        Software Development, Full Stack Development, and Backend Engineering
+          Data Science, Machine Learning, and Data-Driven Application Development
         </span>
-        . Passionate about building practical, scalable, and user-focused applications that solve real-world problems.
+        . I am passionate about analyzing data, building intelligent systems, and creating scalable solutions that solve real-world problems.
       </p>
 
       <p className="mt-4 leading-8 text-slate-300">
-      Hands-on experience with{" "}
+        I have hands-on experience with{" "}
         <span className="font-semibold text-indigo-400">
-        C++, Java, Python, JavaScript, React, Node.js, Express, MongoDB, MySQL, REST APIs, and Docker
+          Python, C++, Java, SQL, Pandas, NumPy, Matplotlib, scikit-learn, Tableau, Hadoop, and Apache technologies
         </span>{" "}
-        through projects involving web development, secure authentication, real-time systems, and analytics-driven platforms. Focused on writing clean, maintainable code and developing efficient, reliable solutions.
+        through projects involving data analysis, predictive modeling, and large-scale data processing. I focus on writing clean, efficient, and maintainable code while delivering reliable and insight-driven solutions.
       </p>
 
       <p className="mt-4 leading-8 text-slate-300">
         I am actively seeking{" "}
         <span className="font-semibold text-indigo-400">
-          Internship or Entry-Level Software Engineer Roles
+          Internship or Entry-Level Data Science / Machine Learning Roles
         </span>{" "}
-        where I can contribute to analytics-driven teams, continue learning from
-        industry professionals, and grow as a{" "}
+        where I can contribute to data-driven teams, learn from industry professionals, and grow as a{" "}
         <span className="font-semibold text-indigo-400">
-        Software Engineer
+          Data Scientist / Machine Learning Engineer
         </span>
         .
       </p>

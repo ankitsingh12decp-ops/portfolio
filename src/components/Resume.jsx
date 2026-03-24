@@ -17,7 +17,7 @@ export default function ResumePage() {
   const handleDownload = () => {
     const link = document.createElement("a");
     link.href = RESUME_DATA.downloadUrl;
-    link.download = "Suraj-Kumar-Pandey-Resume.pdf";
+    link.download = "Ankit-Kumar-Resume.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

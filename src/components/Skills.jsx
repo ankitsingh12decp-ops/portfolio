@@ -4,47 +4,43 @@ import { useTheme } from "../ThemeContext";
 import { Code2, Users } from "lucide-react";
 const technicalSkills = [
   {
-    title: "Frontend Technologies",
+    title: "Programming & Core Concepts",
     items: [
-      "HTML",
-      "CSS",
-      "Bootstrap",
-      "Tailwind CSS",
-      "JavaScript",
-      "React.js",
-      "Framer Motion",
-    ],
-  },
-  {
-    title: "State Management & UI",
-    items: [
-      "Redux",
-      "Recoil",
-      "Context API",
-      "Responsive Design",
-      "UI/UX",
-    ],
-  },
-  {
-    title: "Backend Technologies",
-    items: [
-      "Node.js",
-      "Express.js",
-      "PHP",
-      "Laravel",
-      "REST APIs",
-      "Authentication",
-    ],
-  },
-  {
-    title: "Databases & Programming",
-    items: [
-      "MongoDB",
-      "MySQL",
-      "SQL",
-      "Java",
+      "Python",
       "C++",
-      "JavaScript",
+      "Java",
+      "SQL",
+      "Data Structures & Algorithms",
+    ],
+  },
+  {
+    title: "Data Analysis & Visualization",
+    items: [
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "Tableau",
+      "Excel",
+    ],
+  },
+  {
+    title: "Machine Learning",
+    items: [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "scikit-learn",
+      "Model Evaluation",
+      "Feature Engineering",
+    ],
+  },
+  {
+    title: "Big Data & Technologies",
+    items: [
+      "Hadoop",
+      "Apache Spark (Basics)",
+      "Big Data Processing",
+      "Data Pipelines",
     ],
   },
   {
@@ -52,31 +48,30 @@ const technicalSkills = [
     items: [
       "Git",
       "GitHub",
-      "Postman",
+      "Jupyter Notebook",
       "VS Code",
-      "XAMPP",
-      "Figma",
+      "Linux",
+      "Docker",
     ],
   },
 ];
-
 const softSkills = [
   {
     title: "Communication & Collaboration",
     items: [
-      "Communication",
-      "Teamwork",
-      "Collaboration",
+      "Effective Communication",
+      "Team Collaboration",
       "Presentation Skills",
+      "Stakeholder Understanding",
     ],
   },
   {
-    title: "Problem Solving & Development",
+    title: "Analytical Thinking",
     items: [
       "Problem Solving",
       "Critical Thinking",
-      "Debugging",
-      "Logical Thinking",
+      "Data Interpretation",
+      "Logical Reasoning",
     ],
   },
   {
@@ -85,7 +80,7 @@ const softSkills = [
       "Time Management",
       "Adaptability",
       "Continuous Learning",
-      "Project Management",
+      "Attention to Detail",
     ],
   },
 ];
